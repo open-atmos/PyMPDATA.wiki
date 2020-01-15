@@ -10,3 +10,5 @@
   - section 3.7 in Jaruga et al. 2015
 - timing, etc:
   Arabas et al. 2014 example?
+- diffusion in soil
+- pedestrian dynamics
