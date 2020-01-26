@@ -11,6 +11,7 @@
 - timing, etc:
   Arabas et al. 2014 example?
 - diffusion in soil
+- diffusion in 2D
 - pedestrian dynamics
 - finance: Asian options? volatility eq.
 - HJB? (Merton's prtfolio?)
