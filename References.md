@@ -17,3 +17,6 @@
 - [Arabas & Farhat 2019 (J. Comp. Appl. Math.)](https://doi.org/10.1016/j.cam.2019.05.023)   
   "_Derivative pricing as a transport problem: MPDATA solutions to Black–Scholes-type equations_"
 
+### infinite gauge option of MPDATA:
+- [Szmelter & Gillard 2020](https://doi.org/10.1016/j.compfluid.2020.104454)   
+  "_A Multidimensional Positive Definite Remapping Algorithm for Unstructured Meshes_"
