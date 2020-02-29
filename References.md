@@ -14,6 +14,8 @@
   "_Aerosol Science: Theory and Practice_" (Sect. 5.19)
 - [Kostoglou & Karabelas 1995 (Chem. Eng. Comm. 136)](https://doi.org/10.1080/00986449508936360)    
   "_Evaluation of Numerical Methods for Simulating an Evolving Particle Size Distribution in Growth Processes_"
+- [Liu et al. 1997 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1997)054%3C2493:VOMFCO%3E2.0.CO;2)    
+  "_Variational Optimization Method for Calculation of Cloud Drop Growth in an Eulerian Drop-Size Framework_"
 - [Li et al. 2017](https://doi.org/10.1002/2017MS000930)    
   "_Eulerian and Lagrangian approaches to multidimensional condensation and collection_" (Appendix A: Upwinding Scheme for a Nonuniform Mesh)
 - [Morrison et al. 2018 (J. Atmos. Sci. 75)](https://doi.org/10.1175/JAS-D-18-0055.1)    
