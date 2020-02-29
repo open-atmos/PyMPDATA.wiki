@@ -1,7 +1,23 @@
 ### reviews:
 
 
-### MPDATA for condensational growth:
+### upwind, MPDATA and other transport solvers for condensational growth:
+- [Kovetz & Olund_1969 (J. Atmos. Sci. 26)](https://doi.org/10.1175/1520-0469(1969)026<1060:TEOCAC>2.0.CO;2)    
+  "_The Effect of Coalescence and Condensation on Rain Formation in a Cloud of Finite Vertical Extent_" (Sect. 3.3)
+- [Smolarkiewicz 1984 (J. Comp. Phys. 54)](https://doi.org/10.1016/0021-9991(84)90121-9)    
+  "_A fully multidimensional positive definite advection transport algorithm with small implicit diffusion_" (Sect. 5.1)
+- [Tsang & Korgaonkar 1987 (Aerosol. Sci. Tech. (7))](https://doi.org/10.1080/02786828708959167)   
+  "_Effect of Evaporation on the Extinction Coefficient of an Aerosol Cloud_"
+- [Tsang & Rao 1988 (Aerosol. Sci. Tech. (9))](https://doi.org/10.1080/02786828808959214)   
+  "_Comparison of Different Numerical Schemes for Condensational Growth of Aerosols_"
+- [Williams & Loyalka 1991](http://www.worldcat.org/oclc/839280220)    
+  "_Aerosol Science: Theory and Practice_" (Sect. 5.19)
+- [Kostoglou & Karabelas 1995 (Chem. Eng. Comm. 136)](https://doi.org/10.1080/00986449508936360)    
+  "_Evaluation of Numerical Methods for Simulating an Evolving Particle Size Distribution in Growth Processes_"
+- [Li et al. 2017](https://doi.org/10.1002/2017MS000930)    
+  "_Eulerian and Lagrangian approaches to multidimensional condensation and collection_" (Appendix A: Upwinding Scheme for a Nonuniform Mesh)
+- [Morrison et al. 2018 (J. Atmos. Sci. 75)](https://doi.org/10.1175/JAS-D-18-0055.1)    
+  "_Broadening of Modeled Cloud Droplet Spectra Using Bin Microphysics in an Eulerian Spatial Domain_"
 
 ### advection-diffusion as advection-only transport:
 - [Lange 1978 (J. Appl. Meteorol. 17)](https://doi.org/10.1175/1520-0450(1978)017%3C0320:ATDPIC%3E2.0.CO;2)   
