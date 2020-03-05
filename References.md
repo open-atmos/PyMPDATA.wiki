@@ -59,4 +59,5 @@
 ### method of lines/characteristics and advection eq:
 - [Hundsdorfer & Trompert 1994 (Appl. Num. Math. 13)](https://doi.org/10.1016/0168-9274(94)90009-4)    
   "_Method of lines and direct discretization: a comparison for linear advection_"
-- 
+- [Sarra 2003](https://www.maa.org/node/115396)    
+  "_The Method of Characteristics & Conservation Laws_"
