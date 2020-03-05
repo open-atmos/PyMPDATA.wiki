@@ -54,10 +54,10 @@
 
 ### MPDATA on a sphere:
 - [Smolarkiewicz & Rasch 1991 (J. Atmos. Sci. 48)](https://doi.org/10.1175/1520-0469(1991)048%3C0793:MAOTSA%3E2.0.CO;2)   
-  "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach _"
+  "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach_"
 - [Hundsdorfer et al. 1995](https://doi.org/10.1006/jcph.1995.1042)   
   "_A Positive Finite-Difference Advection Scheme_"
-- [Smolarkiewicz and Szmelter 2005 (J. Comp. Phys. 206)](https://doi.org/10.1016/j.jcp.2004.12.021)
+- [Smolarkiewicz and Szmelter 2005 (J. Comp. Phys. 206)](https://doi.org/10.1016/j.jcp.2004.12.021)    
   "_MPDATA: an edge-based unstructured-grid formulation"
 - [Jaruga et al. 2015 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-8-1005-2015)    
   "_libmpdata++ 1.0: a library of parallel MPDATA solvers for systems of generalised transport equations_"
