@@ -39,9 +39,18 @@
 - [Arabas & Farhat 2019 (J. Comp. Appl. Math.)](https://doi.org/10.1016/j.cam.2019.05.023)   
   "_Derivative pricing as a transport problem: MPDATA solutions to Black–Scholes-type equations_"
 
-### infinite gauge option of MPDATA:
+### MPDATA variants: infinite gauge:
+- ...
+- [Margolin & Shashkov 2006 (Num. Meth. Fluids 50)](https://doi.org/10.1002/fld.1070)    
+  "_MPDATA: gauge transformations, limiters and monotonicity_"
 - [Szmelter & Gillard 2020](https://doi.org/10.1016/j.compfluid.2020.104454)   
   "_A Multidimensional Positive Definite Remapping Algorithm for Unstructured Meshes_"
+
+### MPDATA variants: summed-series antidiffusive velocities
+- [Beason & Margolin 1988 (LLNL report UCRL-99731)](https://www.osti.gov/servlets/purl/7049237)   
+  "_DPDC: A second-order monotone scheme for advection_"
+- [Margolin & Shashkov 2006 (Num. Meth. Fluids 50)](https://doi.org/10.1002/fld.1070)    
+  "_MPDATA: gauge transformations, limiters and monotonicity_"
 
 ### MPDATA on a sphere:
 - [Smolarkiewicz & Rasch 1991 (J. Atmos. Sci. 48)](https://doi.org/10.1175/1520-0469(1991)048%3C0793:MAOTSA%3E2.0.CO;2)   
@@ -51,7 +60,7 @@
 - [Smolarkiewicz and Szmelter 2005 (J. Comp. Phys. 206)](https://doi.org/10.1016/j.jcp.2004.12.021)
   "_MPDATA: an edge-based unstructured-grid formulation"
 - [Jaruga et al. 2015 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-8-1005-2015)    
-  "_libmpdata++ 1.0: a library of parallel MPDATA solvers for systems of generalised transport equations _"
+  "_libmpdata++ 1.0: a library of parallel MPDATA solvers for systems of generalised transport equations_"
 - [Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)    
   "_MPDATA: Third-order accuracy for variable flows_"
 
