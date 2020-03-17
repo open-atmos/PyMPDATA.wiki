@@ -4,6 +4,8 @@
 ### upwind, MPDATA and other transport solvers for condensational growth:
 - [Kovetz & Olund 1969 (J. Atmos. Sci. 26)](https://doi.org/10.1175/1520-0469(1969)026<1060:TEOCAC>2.0.CO;2)    
   "_The Effect of Coalescence and Condensation on Rain Formation in a Cloud of Finite Vertical Extent_" (Sect. 3.3)
+- [Tsang & Brock 1982 (Aerosol Sci. Tech. 2)](https://doi.org/10.1080/02786828308958637)   
+  _"Simulation of Condensation Aerosol Growth by Condensation and Evaporation_"
 - [Smolarkiewicz 1984 (J. Comp. Phys. 54)](https://doi.org/10.1016/0021-9991(84)90121-9)    
   "_A fully multidimensional positive definite advection transport algorithm with small implicit diffusion_" (Sect. 5.1)
 - [Tsang & Korgaonkar 1987 (Aerosol. Sci. Tech. (7))](https://doi.org/10.1080/02786828708959167)   
