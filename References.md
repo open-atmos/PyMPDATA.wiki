@@ -2,7 +2,7 @@
 
 
 ### upwind, MPDATA and other transport solvers for condensational growth:
-- [Kovetz & Olund_1969 (J. Atmos. Sci. 26)](https://doi.org/10.1175/1520-0469(1969)026<1060:TEOCAC>2.0.CO;2)    
+- [Kovetz & Olund 1969 (J. Atmos. Sci. 26)](https://doi.org/10.1175/1520-0469(1969)026<1060:TEOCAC>2.0.CO;2)    
   "_The Effect of Coalescence and Condensation on Rain Formation in a Cloud of Finite Vertical Extent_" (Sect. 3.3)
 - [Smolarkiewicz 1984 (J. Comp. Phys. 54)](https://doi.org/10.1016/0021-9991(84)90121-9)    
   "_A fully multidimensional positive definite advection transport algorithm with small implicit diffusion_" (Sect. 5.1)
@@ -70,3 +70,16 @@
   "_Method of lines and direct discretization: a comparison for linear advection_"
 - [Sarra 2003 (JOMA)](https://www.maa.org/node/115396)    
   "_The Method of Characteristics & Conservation Laws_"
+
+### upwind/upstream/donor-cell/...
+- [Leonard 1979 (Computer Methods in Applied Mechanics and Engineering 19)](https://doi.org/10.1016/0045-7825(79)90034-3)   
+  "_A stable and accurate convective modelling procedure based on quadratic upstream interpolation_"
+
+
+
+
+### modified equation analysis
+- [Warming & Hyett 1974 (J. Comp. Phys. 14)](http://doi.org/10.1016/0021-9991(74)90011-4)   
+  "_The modified equation approach to the stability and accuracy analysis of finite-difference methods_"
+- [Trangenstein 2009 (ISBN: 9780521877275)](https://services.math.duke.edu/~jliu/math226/book2.pdf)   
+  "_Numerical Solution of Hyperbolic Partial Differential Equations_"
