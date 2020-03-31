@@ -1,3 +1,7 @@
+### early works:
+- [Courant et al. 1952 (Comm. Pure Appl. Math 5)](http://doi.org/10.1002/cpa.3160050303)   
+  "_On the solution of nonlinear hyperbolic differential equations by finite differences_"
+
 ### general references:
 - [Richtmyer 1962 (NCAR Technical Notes 63-2)](http://dx.doi.org/10.5065/D67P8WCQ)   
   "_A Survey of Difference Methods for Non-Steady Fluid Dynamics_"
