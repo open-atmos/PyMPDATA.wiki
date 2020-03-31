@@ -1,4 +1,8 @@
-### reviews:
+### general references:
+- [Richtmyer 1962 (NCAR Technical Notes 63-2)](http://dx.doi.org/10.5065/D67P8WCQ)   
+  "_A Survey of Difference Methods for Non-Steady Fluid Dynamics_"
+
+### MPDATA reviews:
 
 
 ### upwind, MPDATA and other transport solvers for condensational growth:
