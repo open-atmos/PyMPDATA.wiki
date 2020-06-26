@@ -74,6 +74,9 @@
 - [Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)    
   "_MPDATA: Third-order accuracy for variable flows_"
 
+### MPDATA performance:
+- [Smolarkiewicz & Rasch 1991 (J. Atmos. Sci. 48)](https://doi.org/10.1175/1520-0469(1991)048%3C0793:MAOTSA%3E2.0.CO;2)   
+  "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach_"
 
 ### method of lines/characteristics and advection eq:
 - [Hundsdorfer & Trompert 1994 (Appl. Num. Math. 13)](https://doi.org/10.1016/0168-9274(94)90009-4)    
