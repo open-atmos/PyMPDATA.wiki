@@ -30,6 +30,8 @@
   "_Eulerian and Lagrangian approaches to multidimensional condensation and collection_" (Appendix A: Upwinding Scheme for a Nonuniform Mesh)
 - [Morrison et al. 2018 (J. Atmos. Sci. 75)](https://doi.org/10.1175/JAS-D-18-0055.1)    
   "_Broadening of Modeled Cloud Droplet Spectra Using Bin Microphysics in an Eulerian Spatial Domain_"
+- [Wei et al. 2020 (MDPI Atmosphere)](https://doi.org/10.3390/atmos11060632)   
+  "_A Lagrangian Advection Scheme for Solving Cloud Droplet Diffusion Growth_"
 
 ### advection-diffusion as advection-only transport:
 - [Lange 1978 (J. Appl. Meteorol. 17)](https://doi.org/10.1175/1520-0450(1978)017%3C0320:ATDPIC%3E2.0.CO;2)   
