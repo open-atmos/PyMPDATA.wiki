@@ -11,6 +11,8 @@
 - diffusion in soil
 - pedestrian dynamics
 - finance: Asian options? volatility eq.
-- HJB? (Merton's prtfolio?)
+- HJB? (Merton's portfolio?)
 - aquaplanet?
 - shallow water on a sphere
+- Gaussian grid on a sphere
+- sand dunes
