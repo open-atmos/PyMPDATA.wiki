@@ -16,4 +16,5 @@
 - shallow water on a sphere
 - Gaussian grid on a sphere
 - sand dunes
+- four-dimensional advection-diffusion problem: https://doi.org/10.21314/JCF.2015.293
 - bulk microphysics
