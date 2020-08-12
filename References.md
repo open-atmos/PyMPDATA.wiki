@@ -79,6 +79,8 @@
 ### MPDATA performance:
 - [Smolarkiewicz & Rasch 1991 (J. Atmos. Sci. 48)](https://doi.org/10.1175/1520-0469(1991)048%3C0793:MAOTSA%3E2.0.CO;2)   
   "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach_"
+- [Smolarkiewicz and Szmelter 2005 (J. Comp. Phys. 206)](https://doi.org/10.1016/j.jcp.2004.12.021)    
+  "_MPDATA: an edge-based unstructured-grid formulation"
 
 ### method of lines/characteristics and advection eq:
 - [Hundsdorfer & Trompert 1994 (Appl. Num. Math. 13)](https://doi.org/10.1016/0168-9274(94)90009-4)    
