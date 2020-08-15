@@ -69,8 +69,6 @@
   "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach_"
 - [Hundsdorfer et al. 1995](https://doi.org/10.1006/jcph.1995.1042)   
   "_A Positive Finite-Difference Advection Scheme_"
-- [Smolarkiewicz and Szmelter 2005 (J. Comp. Phys. 206)](https://doi.org/10.1016/j.jcp.2004.12.021)    
-  "_MPDATA: an edge-based unstructured-grid formulation"
 - [Jaruga et al. 2015 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-8-1005-2015)    
   "_libmpdata++ 1.0: a library of parallel MPDATA solvers for systems of generalised transport equations_"
 - [Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)    
