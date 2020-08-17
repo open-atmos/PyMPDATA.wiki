@@ -22,3 +22,5 @@
 - Black-Scholes with 3rd order option
 - unstructured mesh
 - semi-Lagrangian
+- MHD hello world
+- LLVM profiling
