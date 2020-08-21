@@ -24,3 +24,6 @@
 - semi-Lagrangian
 - MHD hello world
 - LLVM profiling
+- MPI tests on Raspberry Pi cluster
+- von Karman streak
+- TGV
