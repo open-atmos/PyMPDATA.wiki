@@ -7,7 +7,9 @@
   "_A Survey of Difference Methods for Non-Steady Fluid Dynamics_"
 
 ### MPDATA reviews:
-
+- Smolarkiewicz and Margolin 1998
+- [Smolarkiewicz and Margolin 2001](https://doi.org/10.1007/978-1-4615-0663-8_81)
+- Smolarkiewicz 2006
 
 ### upwind, MPDATA and other transport solvers for condensational growth:
 - [Kovetz & Olund 1969 (J. Atmos. Sci. 26)](https://doi.org/10.1175/1520-0469(1969)026<1060:TEOCAC>2.0.CO;2)    
