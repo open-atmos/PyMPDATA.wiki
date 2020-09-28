@@ -71,6 +71,8 @@
   "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach_"
 - [Hundsdorfer et al. 1995](https://doi.org/10.1006/jcph.1995.1042)   
   "_A Positive Finite-Difference Advection Scheme_"
+- [Margolin, Shashkov & Smolarkiewicz 2000 (Comp. Meth. Appl. Mech. Eng. 187)](https://doi.org/10.1016/S0045-7825(00)80001-8)   
+  "_A discrete operator calculus for finite difference approximations_"
 - [Jaruga et al. 2015 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-8-1005-2015)    
   "_libmpdata++ 1.0: a library of parallel MPDATA solvers for systems of generalised transport equations_"
 - [Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)    
@@ -79,6 +81,8 @@
 ### MPDATA performance:
 - [Smolarkiewicz & Rasch 1991 (J. Atmos. Sci. 48)](https://doi.org/10.1175/1520-0469(1991)048%3C0793:MAOTSA%3E2.0.CO;2)   
   "_Monotone Advection on the Sphere: An Eulerian Versus Semi-Lagrangian Approach_"
+- [Margolin, Shashkov & Smolarkiewicz 2000 (Comp. Meth. Appl. Mech. Eng. 187)](https://doi.org/10.1016/S0045-7825(00)80001-8)   
+  "_A discrete operator calculus for finite difference approximations_"
 - [Smolarkiewicz and Szmelter 2005 (J. Comp. Phys. 206)](https://doi.org/10.1016/j.jcp.2004.12.021)    
   "_MPDATA: an edge-based unstructured-grid formulation"
 
