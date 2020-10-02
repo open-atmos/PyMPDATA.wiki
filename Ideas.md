@@ -28,3 +28,4 @@
 - von Karman streak
 - TGV
 - Kahan summation
+- 2D spatial + spectral advection for cond growth
