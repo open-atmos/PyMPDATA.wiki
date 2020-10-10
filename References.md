@@ -77,6 +77,8 @@
   "_libmpdata++ 1.0: a library of parallel MPDATA solvers for systems of generalised transport equations_"
 - [Waruszewski et al. 2018](https://doi.org/10.1016/j.jcp.2018.01.005)    
   "_MPDATA: Third-order accuracy for variable flows_"
+- [Ackmann et al. 2020](https://arxiv.org/pdf/2010.02866)   
+  "_Machine-Learned Preconditioners for Linear Solvers in Geophysical Fluid Flows_"
 
 ### MPDATA performance:
 - [Smolarkiewicz & Rasch 1991 (J. Atmos. Sci. 48)](https://doi.org/10.1175/1520-0469(1991)048%3C0793:MAOTSA%3E2.0.CO;2)   
