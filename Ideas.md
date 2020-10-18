@@ -16,6 +16,7 @@
 - shallow water on a sphere
 - Gaussian grid on a sphere
 - sand dunes
+- benchmar arakawa_c fields against fortran, blitz++, eigen, ...
 - four-dimensional advection-diffusion problem: https://doi.org/10.21314/JCF.2015.293
 - bulk microphysics
 - example from "Blending Brownian motion and heat equation" by Emiliano Cristiani
