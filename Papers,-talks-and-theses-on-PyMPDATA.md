@@ -4,9 +4,9 @@
   [[arXiv]](https://arxiv.org/abs/2011.14726)
 
 ## Talks:
-- Sylwester Arabas (Sep 30 2019, LLNL; Oct 4 2019, NCAR)   
+- Sylwester Arabas (Sep 30 2019, LANL; Oct 4 2019, NCAR)   
   "_On applications of MPDATA in cloud microphysics and finance_"   
-  [[slides LLNL]](http://www.ii.uj.edu.pl/~arabas/talk-20190930-LANL.pdf) [[slides NCAR]](http://www.ii.uj.edu.pl/~arabas/talk-20191004-ncar.pdf)
+  [[slides LANL]](http://www.ii.uj.edu.pl/~arabas/talk-20190930-LANL.pdf) [[slides NCAR]](http://www.ii.uj.edu.pl/~arabas/talk-20191004-ncar.pdf)
 
 ## Theses:
 - Michael Olesik 2020 (defended Sep. 28, MSc in Theoretical Physics, Jagiellonian University)    
