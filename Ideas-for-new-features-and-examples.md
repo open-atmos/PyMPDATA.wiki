@@ -9,3 +9,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Packaging, dissemination, etc:
 - PyPI package
 - conda package
+
+
+### CI features:
+- as in PySDM wiki: https://github.com/atmos-cloud-sim-uj/PySDM/wiki/Ideas-for-new-features-and-examples#new-ci-features
