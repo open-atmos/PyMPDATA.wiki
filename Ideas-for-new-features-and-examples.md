@@ -12,4 +12,5 @@ Some of the ideas listed below are good candidates for individual or team projec
 
 
 ### CI features:
+- timing test for compilation (so that if new version of, let's say, numba makes compilation much longer an assert fails) 
 - as in PySDM wiki: https://github.com/atmos-cloud-sim-uj/PySDM/wiki/Ideas-for-new-features-and-examples#new-ci-features
