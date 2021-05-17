@@ -5,6 +5,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - Parallelisation using ga4py: https://github.com/GlobalArrays/ga4py
 - Parallelisation using numba-mpi: https://github.com/atmos-cloud-sim-uj/numba-mpi
 - Kahan summation
+- handle multiple fields within PyMPDATA?
 
 
 ### Performance:
