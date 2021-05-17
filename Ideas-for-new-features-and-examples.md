@@ -11,7 +11,8 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Performance:
 - LLVM profiling
 - benchmark arakawa_c fields against fortran, blitz++, eigen, ...
-
+- automated test on travis comparing with libmpdata++ (and/or microHH) 
+ 
 
 ### New examples:
 - droplet population evaporation (as for condensation in Olesik et al.)
