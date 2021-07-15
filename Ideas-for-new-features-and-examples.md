@@ -16,6 +16,7 @@ Some of the ideas listed below are good candidates for individual or team projec
  
 
 ### New examples:
+- biology: https://link.springer.com/chapter/10.1007/3-540-27907-5_11
 - droplet population evaporation (as for condensation in Olesik et al.)
 - example with an error norm involving G factr (see comment in Olesik et al.)
 - isopycnic, flow over a hill:
