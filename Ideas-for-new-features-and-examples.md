@@ -38,6 +38,8 @@ Some of the ideas listed below are good candidates for individual or team projec
 - benchmark arakawa_c fields against fortran, blitz++, eigen, ...
 - automated test on travis comparing with libmpdata++ (and/or microHH) 
  
+### Refactors:
+- common base class for VectorField and ScalarField with common code 
 
 ### New examples:
 - biology: https://link.springer.com/chapter/10.1007/3-540-27907-5_11
