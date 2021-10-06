@@ -37,6 +37,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - LLVM profiling
 - benchmark arakawa_c fields against fortran, blitz++, eigen, ...
 - automated test on travis comparing with libmpdata++ (and/or microHH) 
+- min/max searches within FCT could be coalesced
  
 ### Refactors:
 - common base class for VectorField and ScalarField with common code 
