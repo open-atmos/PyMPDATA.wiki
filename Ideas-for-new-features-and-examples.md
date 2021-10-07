@@ -42,7 +42,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Refactors:
 - common base class for VectorField and ScalarField with common code 
 - move axpy to formulae
-- phase out Travelsals class (refactor around Stepper::make_step_impl)
+- njit_flags also in indexers?
 
 ### New examples:
 - biology: https://link.springer.com/chapter/10.1007/3-540-27907-5_11
