@@ -75,6 +75,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - von Karman streak
 - TGV
 - diffusion-only example employing analytic solution (e.g. eq. (31) from Smolarkiewicz and Clark 1986 (and eq. 30 in Smolarkiewicz, P. K., & Szmelter, J. 2005)) 
+- threads vs. MPI, weak/trong scaling analysis
 
 ### Misc:
 - MPI tests on Raspberry Pi cluster
