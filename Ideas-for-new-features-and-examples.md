@@ -46,6 +46,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - njit_flags also in indexers?
 
 ### New examples:
+- reproduce Hasselmann's Monte-Carlo & analytical solutions to the Fokker-Planck equation for a general stochastic climate model 
 - biology: https://link.springer.com/chapter/10.1007/3-540-27907-5_11
 - droplet population evaporation (as for condensation in Olesik et al.)
 - example with an error norm involving G factr (see comment in Olesik et al.)
