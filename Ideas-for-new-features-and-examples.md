@@ -46,6 +46,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - njit_flags also in indexers?
 
 ### New examples:
+- Bott's two-step stochastic coalescence scheme using MPDATA for the second step: https://www2.meteo.uni-bonn.de/forschung/gruppen/tgwww/people/abott/publications/1998/cofm.html
 - reproduce Hasselmann's Monte-Carlo & analytical solutions to the Fokker-Planck equation for a general stochastic climate model 
 - biology: https://link.springer.com/chapter/10.1007/3-540-27907-5_11
 - droplet population evaporation (as for condensation in Olesik et al.)
